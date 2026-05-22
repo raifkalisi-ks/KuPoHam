@@ -1,8 +1,23 @@
 import React, { useMemo, useState } from "react";
 import { motion } from "framer-motion";
 import { Search, MapPin, Star, Utensils, Plus, Filter, Heart, Clock } from "lucide-react";
-import { Card, CardContent } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
+const Card = ({ children, className, onClick }) => (
+  <div onClick={onClick} className={className}>
+    {children}
+  </div>
+);
+
+const CardContent = ({ children, className }) => (
+  <div className={className}>
+    {children}
+  </div>
+);
+
+const Button = ({ children, className }) => (
+  <button className={className}>
+    {children}
+  </button>
+);
 
 const restaurants = [
   {
