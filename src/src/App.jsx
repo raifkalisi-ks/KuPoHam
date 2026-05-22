@@ -1,6 +1,7 @@
 import React, { useMemo, useState } from "react";
 import { motion } from "framer-motion";
 import { Search, MapPin, Star, Utensils, Plus, Filter, Heart, Clock } from "lucide-react";
+
 const Card = ({ children, className, onClick }) => (
   <div onClick={onClick} className={className}>
     {children}
@@ -239,8 +240,8 @@ export default function RestaurantReviewsWebsite() {
               <Utensils className="h-6 w-6" />
             </div>
             <div>
-              <h1 className="text-2xl font-black tracking-tight">FoodReview</h1>
-              <p className="text-sm text-gray-500">Gjej restorantet më të mira në qytetin tënd</p>
+              <h1 className="text-2xl font-black tracking-tight">KuPoHaM</h1>
+              <p className="text-sm text-gray-500">Platforma shqiptare për reviews të restoranteve</p>
             </div>
           </div>
           <Button className="rounded-2xl bg-orange-500 px-5 hover:bg-orange-600">
@@ -252,8 +253,8 @@ export default function RestaurantReviewsWebsite() {
       <main className="mx-auto max-w-7xl px-5 py-8">
         <section className="mb-8 overflow-hidden rounded-[2rem] bg-gradient-to-r from-orange-500 to-red-500 p-8 text-white shadow-xl">
           <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
-            <h2 className="max-w-3xl text-4xl font-black leading-tight md:text-6xl">Reviews reale për restorantet më të mira</h2>
-            <p className="mt-4 max-w-2xl text-lg text-orange-50">Lexo komente, krahaso rating dhe zbulo vende të reja për ushqim.</p>
+            <h2 className="max-w-3xl text-4xl font-black leading-tight md:text-6xl">Zbulo restorantet më të mira në Kosovë</h2>
+            <p className="mt-4 max-w-2xl text-lg text-orange-50">Gjej review reale, ushqim fantastik dhe vende të reja për eksperiencën perfekte.</p>
           </motion.div>
         </section>
 
